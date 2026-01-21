@@ -83,108 +83,132 @@
     <hr>
 
     <div class="project-card" id="grab">
-        <h2 class="project-title">GRAB: Generalizable Recognition of Activity in Breeders</h2>
-        <div class="project-tags">Computer Vision · Deep Learning · GTRI</div>
-        <p>
-            **Affiliation:** Georgia Tech Research Institute - Intelligent Sustainable Technology Division
-            **Timeframe:** August 2025 - Present
-            **Status:** Ongoing
-            **Links:** Tracklet Output (Video)
-            #### Project Overview
-
-            Internal research project focused on building a robust, end-to-end computer vision pipeline for recognizing poultry behaviors from barn video. The system is designed to generalize across barns, lighting conditions, and camera viewpoints, supporting long-term goals in precision agriculture and animal welfare monitoring. The work emphasizes scalable data processing, long-horizon temporal reasoning, and robustness in cluttered, real-world agricultural environments.
-
-            _Note: This project was conducted as part of internal research. Descriptions and visuals have been intentionally abstracted to respect confidentiality._
-
-            ---
-            #### System and Technical Context
-            ![GRAB pipeline](images/grab_pipeline.png)
-
-            *Figure: End-to-end perception pipeline from raw barn video to behavior classification.*
-
-            The system operates in real agricultural environments characterized by dense scenes, heavy occlusion, variable lighting, and non-stationary camera viewpoints. Raw video is processed through a multi-stage perception pipeline that isolates individual animals, constructs temporally consistent representations, and classifies behaviors over extended time horizons. Design priorities included generalization across environments, data quality for learning, and extensibility to future large-scale deployment.
-
-            ---
-            #### Responsibilities and Contributions
-
-            **Perception Pipeline Design**
-
-            - Designed an end-to-end poultry activity recognition pipeline spanning segmentation, tracking, and temporal behavior classification from raw barn video
-            - Structured the system to support modular experimentation and future extension
-
-            **Segmentation and Data Quality**
-
-            - Implemented a segmentation-based preprocessing stage using vision foundation models to isolate individual animals in crowded, cluttered scenes
-            - Developed a custom binary classifier to filter segmentation outputs and improve downstream data quality
-
-            ![Normalized confusion matrix for chicken vs non-chicken classifier](images/grab_conf_mat.png)
-
-            *Figure: Normalized confusion matrix for the binary chicken vs non-chicken classifier used to filter segmentation outputs prior to tracklet generation. The classifier reduces false positives from cluttered backgrounds and improves data quality for downstream temporal modeling.*
-
-            **Temporal Modeling and Tracklet Generation**
-
-            - Built a tracklet generation pipeline that aggregates frame-level segmentations into temporally consistent, per-animal video clips
-            - Enabled clip-level modeling for long-horizon behavior classification
-
-            **Labeling and Annotation Workflows**
-
-            - Designed labeling workflows and annotation schemas to support efficient temporal behavior labeling with confidence scores
-            - Balanced annotation cost with downstream model insight
-
-            **Model Evaluation and Generalization**
-
-            - Evaluated and integrated spatiotemporal video models, including transformer-based architectures for long-range temporal reasoning
-            - Conducted robustness experiments across a diverse dataset varying in barn layout, lighting conditions, and camera viewpoints
-            - Developed training, evaluation, and ablation scripts to support systematic model comparison
-
-            **System Scalability and Deployment Readiness**
-
-            - Structured data processing and evaluation pipelines to support scaling to larger datasets
-            - Positioned the system for future integration with precision agriculture analytics
-
-            ---
-            #### Key Technical Challenges
-
-            **Robust Segmentation in Dense Environments**  
-            Barn environments contain heavy occlusion, visual clutter, and overlapping animals. Addressing this required careful preprocessing, post-filtering of segmentation outputs, and quality control to prevent error propagation into later stages.
-
-            **Temporal Consistency and Identity Tracking**  
-            Frame-level predictions were insufficient for behavior understanding. A tracklet generation pipeline was designed to enforce temporal consistency and enable clip-level modeling of individual animals over time.
-
-            **Generalization Across Environments**  
-            Models needed to remain stable across lighting changes, camera placements, and barn layouts. Experiments emphasized cross-environment validation rather than performance on a single site.
-
-            **Scalable Labeling and Evaluation**  
-            Efficient annotation and evaluation were necessary to support iterative experimentation. Custom labeling schemas and evaluation scripts were created to balance annotation cost with actionable model insight.
-
-            ---
-            #### Results and Evidence
-
-            - Demonstrated reliable end-to-end activity recognition from raw video under real-world barn conditions
-            - Improved data quality and model stability through segmentation filtering and tracklet-based representations
-            - Validated model robustness across multiple environments and acquisition conditions
-            - Established a modular perception pipeline suitable for future scaling and deployment
-
-            ---
-            #### Tools and Technologies
-
-            - **Languages and Frameworks:** Python, PyTorch
-            - **Computer Vision:** Segmentation, tracking, spatiotemporal modeling
-            - **Models:** Vision foundation models, transformer-based video architectures
-            - **Data and Experimentation:** Dataset curation, annotation workflows, experiment tracking
-
-            ---
-            #### Artifacts
-
-            Recommended, IP-safe artifacts to include:
-
-            - Conceptual architecture diagram of the segmentation-to-classification pipeline
-            - Anonymized or synthetic tracklet visualizations illustrating temporal clips
-            - Activity taxonomy and labeling schema documentation
-            - Evaluation plots showing relative performance or robustness trends
-            - Short demo video illustrating pipeline flow using abstracted visuals
-        </p>
+        <h2 class="project-title">Generalizable Recognition of Activity in Breeders (GRAB)</h2>
+        
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin-bottom: 20px; font-size: 0.9rem; color: #ccc;">
+            <div><strong>Affiliation:</strong> Georgia Tech Research Institute - Intelligent Sustainable Technology Division</div>
+            <div><strong>Timeframe:</strong> August 2025 - Present</div>
+            <div><strong>Status:</strong> Ongoing</div>
+            <div><strong>Links:</strong> <a href="#" target="_blank">Tracklet Output (Video)</a></div>
         </div>
+
+        <hr style="margin: 20px 0; border-color: #333;">
+
+        <h3>Project Overview</h3>
+        <p>
+            Internal research project focused on building a robust, end-to-end computer vision pipeline for recognizing poultry behaviors from barn video. The system is designed to generalize across barns, lighting conditions, and camera viewpoints, supporting long-term goals in precision agriculture and animal welfare monitoring. The work emphasizes scalable data processing, long-horizon temporal reasoning, and robustness in cluttered, real-world agricultural environments.
+        </p>
+        <p>
+            <em>Note: This project was conducted as part of internal research. Descriptions and visuals have been intentionally abstracted to respect confidentiality.</em>
+        </p>
+
+        <hr style="margin: 20px 0; border-color: #333;">
+
+        <h3>System and Technical Context</h3>
+        
+        <img src="images/grab_pipeline.png" alt="GRAB pipeline" style="width: 100%; margin-bottom: 5px;">
+        <p style="font-size: 0.85rem; color: #888; text-align: center; margin-top: 0;">
+            <em>Figure: End-to-end perception pipeline from raw barn video to behavior classification.</em>
+        </p>
+
+        <p>
+            The system operates in real agricultural environments characterized by dense scenes, heavy occlusion, variable lighting, and non-stationary camera viewpoints. Raw video is processed through a multi-stage perception pipeline that isolates individual animals, constructs temporally consistent representations, and classifies behaviors over extended time horizons. Design priorities included generalization across environments, data quality for learning, and extensibility to future large-scale deployment.
+        </p>
+
+        <hr style="margin: 20px 0; border-color: #333;">
+
+        <h3>Responsibilities and Contributions</h3>
+
+        <strong>Perception Pipeline Design</strong>
+        <ul>
+            <li>Designed an end-to-end poultry activity recognition pipeline spanning segmentation, tracking, and temporal behavior classification from raw barn video</li>
+            <li>Structured the system to support modular experimentation and future extension</li>
+        </ul>
+
+        <strong>Segmentation and Data Quality</strong>
+        <ul>
+            <li>Implemented a segmentation-based preprocessing stage using vision foundation models to isolate individual animals in crowded, cluttered scenes</li>
+            <li>Developed a custom binary classifier to filter segmentation outputs and improve downstream data quality</li>
+        </ul>
+
+        <img src="images/grab_conf_mat.png" alt="Normalized confusion matrix" style="width: 100%; max-width: 600px; display: block; margin: 20px auto 5px;">
+        <p style="font-size: 0.85rem; color: #888; text-align: center; margin-top: 0;">
+            <em>Figure: Normalized confusion matrix for the binary chicken vs non-chicken classifier used to filter segmentation outputs prior to tracklet generation. The classifier reduces false positives from cluttered backgrounds and improves data quality for downstream temporal modeling.</em>
+        </p>
+
+        <strong>Temporal Modeling and Tracklet Generation</strong>
+        <ul>
+            <li>Built a tracklet generation pipeline that aggregates frame-level segmentations into temporally consistent, per-animal video clips</li>
+            <li>Enabled clip-level modeling for long-horizon behavior classification</li>
+        </ul>
+
+        <strong>Labeling and Annotation Workflows</strong>
+        <ul>
+            <li>Designed labeling workflows and annotation schemas to support efficient temporal behavior labeling with confidence scores</li>
+            <li>Balanced annotation cost with downstream model insight</li>
+        </ul>
+
+        <strong>Model Evaluation and Generalization</strong>
+        <ul>
+            <li>Evaluated and integrated spatiotemporal video models, including transformer-based architectures for long-range temporal reasoning</li>
+            <li>Conducted robustness experiments across a diverse dataset varying in barn layout, lighting conditions, and camera viewpoints</li>
+            <li>Developed training, evaluation, and ablation scripts to support systematic model comparison</li>
+        </ul>
+
+        <strong>System Scalability and Deployment Readiness</strong>
+        <ul>
+            <li>Structured data processing and evaluation pipelines to support scaling to larger datasets</li>
+            <li>Positioned the system for future integration with precision agriculture analytics</li>
+        </ul>
+
+        <hr style="margin: 20px 0; border-color: #333;">
+
+        <h3>Key Technical Challenges</h3>
+
+        <p><strong>Robust Segmentation in Dense Environments</strong><br>
+        Barn environments contain heavy occlusion, visual clutter, and overlapping animals. Addressing this required careful preprocessing, post-filtering of segmentation outputs, and quality control to prevent error propagation into later stages.</p>
+
+        <p><strong>Temporal Consistency and Identity Tracking</strong><br>
+        Frame-level predictions were insufficient for behavior understanding. A tracklet generation pipeline was designed to enforce temporal consistency and enable clip-level modeling of individual animals over time.</p>
+
+        <p><strong>Generalization Across Environments</strong><br>
+        Models needed to remain stable across lighting changes, camera placements, and barn layouts. Experiments emphasized cross-environment validation rather than performance on a single site.</p>
+
+        <p><strong>Scalable Labeling and Evaluation</strong><br>
+        Efficient annotation and evaluation were necessary to support iterative experimentation. Custom labeling schemas and evaluation scripts were created to balance annotation cost with actionable model insight.</p>
+
+        <hr style="margin: 20px 0; border-color: #333;">
+
+        <h3>Results and Evidence</h3>
+        <ul>
+            <li>Demonstrated reliable end-to-end activity recognition from raw video under real-world barn conditions</li>
+            <li>Improved data quality and model stability through segmentation filtering and tracklet-based representations</li>
+            <li>Validated model robustness across multiple environments and acquisition conditions</li>
+            <li>Established a modular perception pipeline suitable for future scaling and deployment</li>
+        </ul>
+
+        <hr style="margin: 20px 0; border-color: #333;">
+
+        <h3>Tools and Technologies</h3>
+        <ul>
+            <li><strong>Languages and Frameworks:</strong> Python, PyTorch</li>
+            <li><strong>Computer Vision:</strong> Segmentation, tracking, spatiotemporal modeling</li>
+            <li><strong>Models:</strong> Vision foundation models, transformer-based video architectures</li>
+            <li><strong>Data and Experimentation:</strong> Dataset curation, annotation workflows, experiment tracking</li>
+        </ul>
+
+        <hr style="margin: 20px 0; border-color: #333;">
+
+        <h3>Artifacts</h3>
+        <p>Recommended, IP-safe artifacts to include:</p>
+        <ul>
+            <li>Conceptual architecture diagram of the segmentation-to-classification pipeline</li>
+            <li>Anonymized or synthetic tracklet visualizations illustrating temporal clips</li>
+            <li>Activity taxonomy and labeling schema documentation</li>
+            <li>Evaluation plots showing relative performance or robustness trends</li>
+            <li>Short demo video illustrating pipeline flow using abstracted visuals</li>
+        </ul>
+    </div>
 
     <div class="project-card" id="sling">
         <h2 class="project-title">Singapore Sling v2</h2>
