@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chase Lolley - Robotics Engineer</title>
+    <style>
+        /* --- CSS VARIABLES & RESET --- */
+        :root {
+            --bg-color: #121212;
+            --text-color: #e0e0e0;
+            --accent-color: #64ffda; /* Teal accent */
+            --card-bg: #1e1e1e;
+            --font-main: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: var(--font-main);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        a { color: var(--accent-color); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+
+        /* --- LAYOUT --- */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* --- HEADER --- */
+        header { text-align: left; margin-bottom: 60px; }
+        h1 { font-size: 2.5rem; margin-bottom: 0.2rem; color: #fff; }
+        .subtitle { font-size: 1.2rem; color: #aaa; margin-bottom: 1rem; }
+        .links { font-size: 0.9rem; color: #888; margin-bottom: 2rem; }
+        .intro { font-size: 1.2rem; border-left: 3px solid var(--accent-color); padding-left: 15px; }
+
+        /* --- PROJECTS SECTION --- */
+        .project-card {
+            background-color: var(--card-bg);
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 30px;
+            border: 1px solid #333;
+            transition: transform 0.2s ease;
+        }
+        
+        .project-card:hover { transform: translateY(-3px); border-color: var(--accent-color); }
+        .project-title { font-size: 1.5rem; color: #fff; margin-top: 0; }
+        .project-tags { font-size: 0.85rem; color: #888; margin-bottom: 15px; text-transform: uppercase; letter-spacing: 1px; }
+
+        /* --- IMAGES & MEDIA --- */
+        img { max-width: 100%; height: auto; border-radius: 4px; margin-top: 10px; }
+        
+        /* --- UTILITIES --- */
+        hr { border: 0; border-top: 1px solid #333; margin: 40px 0; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Chase Lolley</h1>
+        <div class="subtitle">Robotics & Machine Learning Engineer | Georgia Tech</div>
+        
+        <div class="links">
+            <a href="mailto:your-email@gatech.edu">Email</a> &nbsp;·&nbsp; 
+            <a href="https://linkedin.com/in/yourprofile" target="_blank">LinkedIn</a> &nbsp;·&nbsp; 
+            <a href="https://github.com/yourusername" target="_blank">GitHub</a>
+        </div>
+
+        <div class="intro">
+            I design end-to-end robotic systems integrating perception, learning, and real-world execution.
+        </div>
+    </header>
+
+    <hr>
+
+    <div class="project-card" id="grab">
+        <h2 class="project-title">GRAB: Generalizable Recognition of Activity in Breeders</h2>
+        <div class="project-tags">Computer Vision · Deep Learning · GTRI</div>
+        <p>
+            Description of the GRAB project goes here. Replace this text with the summary from your markdown file. You can talk about the tech stack, the problem solved, and the results.
+        </p>
+        </div>
+
+    <div class="project-card" id="sling">
+        <h2 class="project-title">Singapore Sling v2</h2>
+        <div class="project-tags">Hardware Design · Field Robotics</div>
+        <p>
+            Overview of the Smart, Low-load, INtelligence Gathering platform.
+        </p>
+    </div>
+
+    <div class="project-card" id="lucid">
+        <h2 class="project-title">LUCID: Look-ahead Unified Causal LiDAR Inference and Diffusion</h2>
+        <div class="project-tags">LiDAR · Diffusion Models · Inference</div>
+        <p>
+            Details on the Deep Learning final project regarding LiDAR inference.
+        </p>
+    </div>
+
+    <div class="project-card" id="tone">
+        <h2 class="project-title">Mind Your Tone</h2>
+        <div class="project-tags">HRI · Feedback Intervention Theory</div>
+        <p>
+            Investigating Feedback Intervention Theory in Robot Learning from Demonstration (LfD).
+        </p>
+    </div>
+
+    <div class="project-card" id="ringbot">
+        <h2 class="project-title">RingBot: A Novel Four DoF Robot</h2>
+        <div class="project-tags">Mechatronics · Control Theory</div>
+        <p>
+            Summary of your undergrad capstone regarding the four DoF robot.
+        </p>
+    </div>
+
+    <div class="project-card" id="kdr">
+        <h2 class="project-title">KDR-GPI: Knowledge-Driven Robotics</h2>
+        <div class="project-tags">Planning · Knowledge Graphs</div>
+        <p>
+            Details on the Grounded Planning Interface.
+        </p>
+    </div>
+
+    <div class="project-card" id="snake">
+        <h2 class="project-title">Snake Robot Inverse Kinematics</h2>
+        <div class="project-tags">Kinematics · Math · Python</div>
+        <p>
+            Inverse Kinematics of a Hyper Redundant Continuum Manipulator with Jacobian Transpose.
+        </p>
+    </div>
+
+    <footer>
+        <p style="text-align: center; color: #555; margin-top: 50px; font-size: 0.8rem;">
+            &copy; 2024 Chase Lolley. Built with simple HTML & CSS.
+        </p>
+    </footer>
+
+</div>
+
+</body>
+</html>
