@@ -3,127 +3,194 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chase Lolley - Robotics Engineer</title>
+    <title>Chase Lolley - Robotics & Machine Learning Engineer</title>
     <style>
-        /* --- GLOBAL STYLES --- */
         :root {
-            --bg-color: #121212;
-            --text-color: #e0e0e0;
-            --accent-color: #64ffda;
-            --card-bg: #1e1e1e;
-            --font-main: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            --primary-color: #003057; /* Georgia Tech Navy */
+            --secondary-color: #B3A369; /* Georgia Tech Gold */
+            --text-color: #333333;
+            --bg-color: #FAFAFA;
         }
-
         body {
-            background-color: var(--bg-color);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
             color: var(--text-color);
-            font-family: var(--font-main);
+            background-color: var(--bg-color);
             margin: 0;
             padding: 0;
-            line-height: 1.6;
         }
-
-        a { color: var(--accent-color); text-decoration: none; }
-        a:hover { text-decoration: underline; }
-
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 3rem 1rem;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        header p {
+            font-size: 1.2rem;
+            margin-top: 0.5rem;
+            color: var(--secondary-color);
+        }
         .container {
-            max-width: 900px;
+            max-width: 1000px;
             margin: 0 auto;
-            padding: 40px 20px;
+            padding: 2rem;
         }
-
-        /* --- HEADER --- */
-        header { margin-bottom: 60px; }
-        h1 { font-size: 2.5rem; margin-bottom: 0.2rem; color: #fff; }
-        .subtitle { font-size: 1.2rem; color: #aaa; margin-bottom: 1rem; }
-        .links { font-size: 0.9rem; color: #888; margin-bottom: 2rem; }
-
-        /* --- PROJECT GRID --- */
-        .project-grid {
+        section {
+            margin-bottom: 3rem;
+        }
+        h2 {
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 0.5rem;
+            color: var(--primary-color);
+        }
+        .contact-links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        .contact-links a:hover {
+            text-decoration: underline;
+        }
+        .grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 25px;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
         }
-
-        /* --- SUMMARY CARD --- */
-        .summary-card {
-            background-color: var(--card-bg);
-            border: 1px solid #333;
+        .card {
+            background: white;
+            padding: 1.5rem;
             border-radius: 8px;
-            padding: 25px;
-            transition: transform 0.2s, border-color 0.2s;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
         }
-
-        .summary-card:hover {
-            transform: translateY(-5px);
-            border-color: var(--accent-color);
+        .card h3 {
+            margin-top: 0;
+            color: var(--primary-color);
         }
-
-        .card-title { font-size: 1.4rem; color: #fff; margin: 0 0 10px 0; }
-        .card-tech { font-size: 0.8rem; color: var(--accent-color); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 15px; }
-        .card-desc { font-size: 0.95rem; color: #ccc; margin-bottom: 20px; }
-        .read-more { font-weight: bold; font-size: 0.9rem; }
-
-        footer { text-align: center; color: #555; margin-top: 60px; font-size: 0.8rem; }
+        .tag {
+            display: inline-block;
+            background: #e0e0e0;
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            margin-right: 0.5rem;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
     </style>
 </head>
 <body>
 
+<header>
+    [cite_start]<h1>Chase Lolley [cite: 2]</h1>
+    [cite_start]<p>Robotics & Machine Learning Engineer [cite: 3]</p>
+    [cite_start]<p>I design end-to-end robotic systems integrating perception, learning, and real-world execution. [cite: 5]</p>
+    <div class="contact-links">
+        [cite_start]<a href="mailto:chaselolleywork@gmail.com">chaselolleywork@gmail.com [cite: 4]</a> | 
+        <a href="https://github.com/chaselolley" target="_blank">GitHub: chaselolley</a>
+    </div>
+</header>
+
 <div class="container">
-    <header>
-        <h1>Chase Lolley</h1>
-        <div class="subtitle">Robotics & Machine Learning Engineer | Georgia Tech</div>
-        <div class="links">
-            <a href="mailto:your-email@gatech.edu">Email</a> &nbsp;·&nbsp; 
-            <a href="https://linkedin.com/in/yourprofile">LinkedIn</a> &nbsp;·&nbsp; 
-            <a href="https://github.com/yourusername">GitHub</a>
+    
+    <section id="education">
+        <h2>Education</h2>
+        <div class="card">
+            [cite_start]<h3>Master of Science in Robotics [cite: 517]</h3>
+            [cite_start]<p><strong>Georgia Institute of Technology [cite: 518]</strong> | [cite_start]Expected May 2026 [cite: 523]</p>
+            [cite_start]<p>GPA: 4.0/4.0 [cite: 523]</p>
+            <hr>
+            [cite_start]<h3>Bachelor of Science in Mechatronics Engineering [cite: 519]</h3>
+            [cite_start]<p><strong>Kennesaw State University [cite: 519]</strong> | [cite_start]May 2024 [cite: 524]</p>
+            [cite_start]<p>GPA: 4.0/4.0 [cite: 525]</p>
         </div>
-        <p style="border-left: 3px solid var(--accent-color); padding-left: 15px;">
-            I design end-to-end robotic systems integrating perception, learning, and real-world execution.
-        </p>
-    </header>
+    </section>
 
-    <h2 style="border-bottom: 1px solid #333; padding-bottom: 10px; margin-bottom: 30px;">Selected Projects</h2>
+    <section id="experience">
+        [cite_start]<h2>Research & Engineering Experience [cite: 520]</h2>
+        <div class="card">
+            [cite_start]<h3>Robotics Graduate Research Assistant [cite: 521]</h3>
+            [cite_start]<p><strong>Georgia Tech Research Institute [cite: 522]</strong> | [cite_start]August 2024 - Present [cite: 526]</p>
+            <ul>
+                [cite_start]<li>Built an end-to-end computer vision and machine learning pipeline for animal activity recognition, spanning segmentation, tracking, and spatiotemporal behavior classification from raw video[cite: 527].</li>
+                [cite_start]<li>Designed and integrated a mobile manipulation system combining omnidirectional base control, autonomous navigation, and robotic arm motion planning using ROS 2, Nav2, ros2_control, and MoveIt2[cite: 530].</li>
+            </ul>
+        </div>
+        <br>
+        <div class="card">
+            [cite_start]<h3>Robotics Systems Engineering Intern [cite: 537]</h3>
+            [cite_start]<p><strong>Greenzie [cite: 538]</strong> | [cite_start]June 2022 - August 2022 [cite: 539]</p>
+            <ul>
+                [cite_start]<li>Integrated and tested hardware and software components for autonomous field robots, including PCB bring-up and ROS-based system debugging[cite: 540].</li>
+                [cite_start]<li>Diagnosed and resolved software and hardware failures through on-site testing and iterative debugging, improving system reliability and uptime[cite: 541].</li>
+            </ul>
+        </div>
+    </section>
 
-    <div class="project-grid">
-
-        <a href="project_grab.html" class="summary-card">
-            <div>
-                <h3 class="card-title">GRAB: Poultry Activity Recognition</h3>
-                <div class="card-tech">Computer Vision · PyTorch · ROS</div>
-                <p class="card-desc">
-                    An end-to-end computer vision pipeline for recognizing poultry behaviors in cluttered barn environments using temporal action localization.
-                </p>
+    <section id="projects">
+        <h2>Featured Projects</h2>
+        <div class="grid">
+            
+            <div class="card">
+                [cite_start]<h3>GRAB: Generalizable Recognition of Activity in Breeders [cite: 14]</h3>
+                [cite_start]<p>Internal research project focused on building a robust, end-to-end computer vision pipeline for recognizing poultry behaviors from barn video. [cite: 20] [cite_start]The system operates in real agricultural environments characterized by dense scenes, heavy occlusion, variable lighting, and non-stationary camera viewpoints. [cite: 43]</p>
+                <div>
+                    [cite_start]<span class="tag">Python [cite: 96]</span>
+                    [cite_start]<span class="tag">PyTorch [cite: 96]</span>
+                    [cite_start]<span class="tag">Segmentation [cite: 97]</span>
+                </div>
             </div>
-            <div class="read-more">View Project &rarr;</div>
-        </a>
 
-        <a href="project_sling.html" class="summary-card">
-            <div>
-                <h3 class="card-title">Singapore Sling v2</h3>
-                <div class="card-tech">Hardware Design · Field Robotics</div>
-                <p class="card-desc">
-                    Smart, Low-load, INtelligence Gathering platform designed for rapid deployment.
-                </p>
+            <div class="card">
+                [cite_start]<h3>SLING: Smart, Low-load, INtelligence Gathering Platform [cite: 102]</h3>
+                [cite_start]<p>Research-oriented robotics systems integration project focused on building a mobile manipulation platform capable of autonomous navigation, compliant manipulation, and intuitive human interaction. [cite: 107]</p>
+                <div>
+                    [cite_start]<span class="tag">ROS 2 [cite: 183]</span>
+                    [cite_start]<span class="tag">Nav2 [cite: 184]</span>
+                    [cite_start]<span class="tag">Mobile Manipulation [cite: 103]</span>
+                </div>
             </div>
-            <div class="read-more">View Project &rarr;</div>
-        </a>
 
-        <a href="project_lucid.html" class="summary-card">
-            <div>
-                <h3 class="card-title">LUCID: LiDAR Inference</h3>
-                <div class="card-tech">Deep Learning · Diffusion Models</div>
-                <p class="card-desc">
-                    Look-ahead Unified Causal LiDAR Inference and Diffusion for predictive perception.
-                </p>
+            <div class="card">
+                [cite_start]<h3>LUCID: Look-ahead Unified Causal LiDAR Inference and Diffusion [cite: 189]</h3>
+                [cite_start]<p>Research project exploring whether short-horizon prediction of future raw LiDAR observations can be achieved using latent diffusion transformers conditioned on current sensor data and ego-motion. [cite: 205]</p>
+                <div>
+                    [cite_start]<span class="tag">Diffusion Models [cite: 253]</span>
+                    [cite_start]<span class="tag">PyTorch [cite: 253]</span>
+                    [cite_start]<span class="tag">Autonomous Driving [cite: 254]</span>
+                </div>
             </div>
-            <div class="read-more">View Project &rarr;</div>
-        </a>
+
+            <div class="card">
+                [cite_start]<h3>Mind Your Tone: Feedback Intervention in Robot Learning [cite: 261]</h3>
+                [cite_start]<p>Designed and conducted a controlled Human-Robot Interaction (HRI) experiment testing whether supportive versus judgmental robot feedback affects both objective task performance and subjective teaching experience when humans teach a robot through teleoperation. [cite: 269]</p>
+                <div>
+                    [cite_start]<span class="tag">HRI [cite: 269]</span>
+                    [cite_start]<span class="tag">RoboSuite [cite: 278]</span>
+                    [cite_start]<span class="tag">MuJoCo [cite: 278]</span>
+                </div>
+            </div>
 
         </div>
+    </section>
 
-    <footer>
-        &copy; 2
+    <section id="skills">
+        [cite_start]<h2>Technical Skills [cite: 566]</h2>
+        <div class="card">
+            [cite_start]<p><strong>Robotics & Autonomy:</strong> ROS 2, ros2_control, Nav2, MoveIt2, mobile manipulation, motion planning, SLAM, state estimation, sensor fusion, behavior trees [cite: 567, 573]</p>
+            [cite_start]<p><strong>Machine Learning & Vision:</strong> PyTorch, transformers, diffusion models, OpenCV, segmentation and tracking, reinforcement learning [cite: 568, 569, 573, 574]</p>
+            [cite_start]<p><strong>Programming & Systems:</strong> Python, C++, Bash, MATLAB, Linux, Git, Docker, GPU training, HPC clusters [cite: 570, 571, 575, 576]</p>
+        </div>
+    </section>
+
+</div>
+
+</body>
+</html>
